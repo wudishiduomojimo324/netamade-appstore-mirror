@@ -26,14 +26,14 @@
    "size": 244256017
   },
   "tv-917e3a": {
-   "version": "5.9.0",
+   "version": "5.9.1",
    "asset": "tv-917e3a__leanback-arm64_v8a.apk",
-   "size": 57808878
+   "size": 60790510
   },
   "cast-33bf30": {
-   "version": "5.9.0",
+   "version": "5.9.1",
    "asset": "cast-33bf30__leanback-arm64_v8a.apk",
-   "size": 57808878
+   "size": 60790510
   },
   "amapauto-d02f31": {
    "version": "9.5.0.600013",
@@ -41,9 +41,9 @@
    "size": 154947836
   },
   "tvbox-q215613905": {
-   "version": "20261118-1218",
-   "asset": "tvbox-q215613905__TVBox_q215613905_20261118-1218-java64.apk",
-   "size": 20775914
+   "version": "20261204-1530",
+   "asset": "tvbox-q215613905__TVBox_q215613905_20261204-1530-java64.apk",
+   "size": 20776002
   },
   "algermusic-official": {
    "version": "v5.1.0",
