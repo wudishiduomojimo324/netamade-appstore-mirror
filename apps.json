@@ -262,16 +262,16 @@
   "name": "DiPlay",
   "description": "社区投屏工具，手机画面低延迟投到车机，可当副屏用。",
   "package": "com.shihab.diplay",
-  "version": "v0.2.22",
+  "version": "0.2.23",
   "versionCode": "37",
   "error": null,
   "icon": "icons/diplay-166291.png",
   "files": [
-   "DiPlay-0.2.22.apk"
+   "DiPlay-0.2.23.apk"
   ],
-  "latestFile": "DiPlay-0.2.22.apk",
-  "latestSize": 19042758,
-  "latestUrl": "https://github.com/wudishiduomojimo324/netamade-appstore-mirror/releases/download/appstore-202610/diplay-166291__DiPlay-0.2.22.apk"
+  "latestFile": "DiPlay-0.2.23.apk",
+  "latestSize": 20310390,
+  "latestUrl": "https://github.com/wudishiduomojimo324/netamade-appstore-mirror/releases/download/appstore-202610/diplay-166291__DiPlay-0.2.23.apk"
  },
  {
   "code": "easyconn-9645f6",
@@ -848,16 +848,16 @@
   "code": "music-e53b20",
   "name": "SaltPlayer 椒盐音乐",
   "package": null,
-  "version": "12.9.0",
+  "version": "13.0.0",
   "versionCode": null,
   "error": null,
   "icon": null,
   "files": [
-   "12.9.0-2026121004-official-arm64-v8a.apk"
+   "13.0.0-2026122201-official-arm64-v8a.apk"
   ],
-  "latestFile": "12.9.0-2026121004-official-arm64-v8a.apk",
-  "latestSize": 13263997,
-  "latestUrl": "https://github.com/wudishiduomojimo324/netamade-appstore-mirror/releases/download/appstore-202610/music-e53b20__12.9.0-2026121004-official-arm64-v8a.apk"
+  "latestFile": "13.0.0-2026122201-official-arm64-v8a.apk",
+  "latestSize": 15672201,
+  "latestUrl": "https://github.com/wudishiduomojimo324/netamade-appstore-mirror/releases/download/appstore-202610/music-e53b20__13.0.0-2026122201-official-arm64-v8a.apk"
  },
  {
   "code": "browser-4d38fc",
