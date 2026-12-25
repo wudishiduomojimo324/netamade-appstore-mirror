@@ -848,16 +848,16 @@
   "code": "music-e53b20",
   "name": "SaltPlayer 椒盐音乐",
   "package": null,
-  "version": "13.0.0",
+  "version": "13.1.0",
   "versionCode": null,
   "error": null,
   "icon": null,
   "files": [
-   "13.0.0-2026122201-official-arm64-v8a.apk"
+   "13.1.0-2026122401-official-arm64-v8a.apk"
   ],
-  "latestFile": "13.0.0-2026122201-official-arm64-v8a.apk",
-  "latestSize": 15672201,
-  "latestUrl": "https://github.com/wudishiduomojimo324/netamade-appstore-mirror/releases/download/appstore-202610/music-e53b20__13.0.0-2026122201-official-arm64-v8a.apk"
+  "latestFile": "13.1.0-2026122401-official-arm64-v8a.apk",
+  "latestSize": 16044571,
+  "latestUrl": "https://github.com/wudishiduomojimo324/netamade-appstore-mirror/releases/download/appstore-202610/music-e53b20__13.1.0-2026122401-official-arm64-v8a.apk"
  },
  {
   "code": "browser-4d38fc",
