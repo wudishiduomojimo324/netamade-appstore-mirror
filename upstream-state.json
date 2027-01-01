@@ -11,9 +11,9 @@
    "size": 16044571
   },
   "mobile-e8006a": {
-   "version": "v1.9.4",
-   "asset": "mobile-e8006a__lx-music-mobile-v1.9.4-arm64-v8a.apk",
-   "size": 13876762
+   "version": "v1.9.5",
+   "asset": "mobile-e8006a__lx-music-mobile-v1.9.5-arm64-v8a.apk",
+   "size": 13876922
   },
   "car-9bbb04": {
    "version": "v1.0.0-beta.4",
@@ -26,14 +26,14 @@
    "size": 244256017
   },
   "tv-917e3a": {
-   "version": "5.9.9",
+   "version": "6.0.0",
    "asset": "tv-917e3a__leanback-arm64_v8a.apk",
-   "size": 57991836
+   "size": 60863162
   },
   "cast-33bf30": {
-   "version": "5.9.9",
+   "version": "6.0.0",
    "asset": "cast-33bf30__leanback-arm64_v8a.apk",
-   "size": 57991836
+   "size": 60863162
   },
   "amapauto-d02f31": {
    "version": "9.5.0.600013",
