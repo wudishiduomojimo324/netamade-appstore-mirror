@@ -246,7 +246,7 @@
   "name": "九龙神火罩",
   "description": "投屏接收端，把手机画面投到车机（民间开发，Miracast/AirPlay 系协议）。",
   "package": "com.jiulong.cast",
-  "version": "5.9.9",
+  "version": "6.0.0",
   "versionCode": "29",
   "error": null,
   "icon": "icons/cast-33bf30.png",
@@ -254,7 +254,7 @@
    "leanback-arm64_v8a.apk"
   ],
   "latestFile": "leanback-arm64_v8a.apk",
-  "latestSize": 57991836,
+  "latestSize": 60863162,
   "latestUrl": "https://github.com/wudishiduomojimo324/netamade-appstore-mirror/releases/download/appstore-202610/cast-33bf30__leanback-arm64_v8a.apk"
  },
  {
@@ -505,16 +505,16 @@
   "name": "LX Music",
   "description": "洛雪音乐助手移动版（开源 lyswhut/lx-music-mobile），已更新到 1.9.2；支持自定义音源与无损下载。",
   "package": "cn.toside.music.mobile",
-  "version": "1.9.4",
+  "version": "1.9.5",
   "versionCode": "79003",
   "error": null,
   "icon": "icons/mobile-e8006a.png",
   "files": [
-   "lx-music-mobile-v1.9.4-arm64-v8a.apk"
+   "lx-music-mobile-v1.9.5-arm64-v8a.apk"
   ],
-  "latestFile": "lx-music-mobile-v1.9.4-arm64-v8a.apk",
-  "latestSize": 13876762,
-  "latestUrl": "https://github.com/wudishiduomojimo324/netamade-appstore-mirror/releases/download/appstore-202610/mobile-e8006a__lx-music-mobile-v1.9.4-arm64-v8a.apk"
+  "latestFile": "lx-music-mobile-v1.9.5-arm64-v8a.apk",
+  "latestSize": 13876922,
+  "latestUrl": "https://github.com/wudishiduomojimo324/netamade-appstore-mirror/releases/download/appstore-202610/mobile-e8006a__lx-music-mobile-v1.9.5-arm64-v8a.apk"
  },
  {
   "code": "mobile-e8006a-2",
@@ -718,7 +718,7 @@
   "name": "OKTV",
   "description": "OK 影视（FongMi TV 内核，开源），点播/直播客户端，需导入接口配置。",
   "package": "com.fongmi.android.tv",
-  "version": "5.9.9",
+  "version": "6.0.0",
   "versionCode": "373",
   "error": null,
   "icon": "icons/tv-917e3a.png",
@@ -726,7 +726,7 @@
    "leanback-arm64_v8a.apk"
   ],
   "latestFile": "leanback-arm64_v8a.apk",
-  "latestSize": 57991836,
+  "latestSize": 60863162,
   "latestUrl": "https://github.com/wudishiduomojimo324/netamade-appstore-mirror/releases/download/appstore-202610/tv-917e3a__leanback-arm64_v8a.apk"
  },
  {
