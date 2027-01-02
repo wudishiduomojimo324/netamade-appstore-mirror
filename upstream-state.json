@@ -26,14 +26,14 @@
    "size": 244256017
   },
   "tv-917e3a": {
-   "version": "6.0.0",
+   "version": "6.0.1",
    "asset": "tv-917e3a__leanback-arm64_v8a.apk",
-   "size": 60863162
+   "size": 60899801
   },
   "cast-33bf30": {
-   "version": "6.0.0",
+   "version": "6.0.1",
    "asset": "cast-33bf30__leanback-arm64_v8a.apk",
-   "size": 60863162
+   "size": 60899801
   },
   "amapauto-d02f31": {
    "version": "9.5.0.600013",
